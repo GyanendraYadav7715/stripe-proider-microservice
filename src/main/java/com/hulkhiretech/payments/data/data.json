@@ -1,0 +1,145 @@
+{
+"account": null,
+"api_version": "2025-05-28.basil",
+"context": null,
+"created": 1776137371,
+"data": {
+"previous_attributes": null,
+"object": {
+"id": "cs_test_b1KJBmczgUaN7DETBdPdtDqVxWUKaNcrNwB4XMG8VK1fMS4SphZE352pAC",
+"object": "checkout.session",
+"adaptive_pricing": {
+"enabled": true
+},
+"after_expiration": null,
+"allow_promotion_codes": null,
+"amount_subtotal": 7400,
+"amount_total": 7400,
+"automatic_tax": {
+"enabled": false,
+"liability": null,
+"provider": null,
+"status": null
+},
+"billing_address_collection": null,
+"branding_settings": {
+"background_color": "#ffffff",
+"border_style": "rounded",
+"button_color": "#0074d4",
+"display_name": "New business sandbox",
+"font_family": "default",
+"icon": null,
+"logo": null
+},
+"cancel_url": "https://stitch.withgoogle.com/preview/10267530570070673509?node-id\u003df055d4f33bab4203b35380f940390bdc\u0026raw\u003d1",
+"client_reference_id": null,
+"client_secret": null,
+"collected_information": null,
+"consent": null,
+"consent_collection": null,
+"created": 1776137278,
+"currency": "inr",
+"currency_conversion": null,
+"custom_fields": [],
+"custom_text": {
+"after_submit": null,
+"shipping_address": null,
+"submit": null,
+"terms_of_service_acceptance": null
+},
+"customer": null,
+"customer_account": null,
+"customer_creation": "if_required",
+"customer_details": {
+"address": {
+"city": null,
+"country": "IN",
+"line1": null,
+"line2": null,
+"postal_code": null,
+"state": null
+},
+"business_name": null,
+"email": "gyan@gmail.com",
+"individual_name": null,
+"name": "gyan",
+"phone": null,
+"tax_exempt": "none",
+"tax_ids": []
+},
+"customer_email": null,
+"discounts": [],
+"expires_at": 1776223678,
+"integration_identifier": null,
+"invoice": null,
+"invoice_creation": {
+"enabled": false,
+"invoice_data": {
+"account_tax_ids": null,
+"custom_fields": null,
+"description": null,
+"footer": null,
+"issuer": null,
+"metadata": {},
+"rendering_options": null
+}
+},
+"livemode": false,
+"locale": null,
+"managed_payments": {
+"enabled": false
+},
+"metadata": {},
+"mode": "payment",
+"origin_context": null,
+"payment_intent": "pi_3TLxfKQRGS3c1HxX1pWziODw",
+"payment_link": null,
+"payment_method_collection": "if_required",
+"payment_method_configuration_details": {
+"id": "pmc_1RXqFJQRGS3c1HxXBPFCXNTj",
+"parent": null
+},
+"payment_method_options": {
+"card": {
+"request_three_d_secure": "automatic"
+}
+},
+"payment_method_types": [
+"card",
+"link"
+],
+"payment_status": "paid",
+"permissions": null,
+"phone_number_collection": {
+"enabled": false
+},
+"recovered_from": null,
+"saved_payment_method_options": null,
+"setup_intent": null,
+"shipping_address_collection": null,
+"shipping_cost": null,
+"shipping_options": [],
+"status": "complete",
+"submit_type": null,
+"subscription": null,
+"success_url": "https://example.com/success",
+"total_details": {
+"amount_discount": 0,
+"amount_shipping": 0,
+"amount_tax": 0
+},
+"ui_mode": "hosted",
+"url": null,
+"wallet_options": null
+}
+},
+"id": "evt_1TLxfMQRGS3c1HxXB3icovAc",
+"livemode": false,
+"object": "event",
+"pending_webhooks": 2,
+"request": {
+"id": null,
+"idempotency_key": null
+},
+"type": "checkout.session.completed"
+}
